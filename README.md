@@ -135,4 +135,4 @@ Windows는 `command`를 `%LOCALAPPDATA%\Teamplit\teamplit-mcp.exe`로 바꿔요.
 - [개인정보 처리방침](https://teamplit.com/privacy.html)
 - [모든 버전](https://github.com/teamplit/homebrew-teamplit/releases)
 
-이 레포에는 설치 파일과 Homebrew cask만 있어요. 문제나 제안은 [Issues](https://github.com/teamplit/homebrew-teamplit/issues)에 남겨 주세요.
+이 레포에는 설치 파일과 Homebrew cask만 있어요. 문제나 제안은 [support@teamplit.com](mailto:support@teamplit.com)으로 보내 주세요. GitHub 계정이 있으면 [Issues](https://github.com/teamplit/homebrew-teamplit/issues)에 남겨도 돼요.
