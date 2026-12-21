@@ -1,9 +1,9 @@
-# 릴리스 워크플로가 0.1.0, c640de37b20742b808e56975bf38f394c0af4d5923444675cc5e19a21d6addee 을 채워 teamplit/homebrew-teamplit 의 Casks/teamplit.rb 로 올린다 (#83).
+# 릴리스 워크플로가 버전과 dmg 의 sha256 을 채워 teamplit/homebrew-teamplit 의 Casks/teamplit.rb 로 올린다 (#83).
 cask "teamplit" do
-  version "0.1.0"
-  sha256 "c640de37b20742b808e56975bf38f394c0af4d5923444675cc5e19a21d6addee"
+  version "0.1.1"
+  sha256 "8b10a5d7be48792e21b670b19e5f831281b7aa5df93dcea259f69e85e5a23556"
 
-  url "https://github.com/teamplit/homebrew-teamplit/releases/download/v#{version}/Teamplit_#{version}_universal.dmg"
+  url "https://github.com/teamplit/homebrew-teamplit/releases/download/v#{version}/Teamplit-mac.dmg"
   name "Teamplit"
   name "팀플릿"
   desc "Team project workspace for notices, schedules, polls and meeting notes"
