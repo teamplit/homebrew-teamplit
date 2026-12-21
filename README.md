@@ -26,17 +26,25 @@
 ### macOS
 
 ```sh
-brew install --cask teamplit/teamplit/teamplit
+brew tap teamplit/teamplit
+brew trust teamplit/teamplit
+brew install --cask teamplit
 ```
 
-또는 [최신 릴리스](https://github.com/teamplit/homebrew-teamplit/releases/latest)에서 `Teamplit_버전_universal.dmg`를 받아 응용 프로그램 폴더로 옮겨요. Apple 실리콘과 Intel 맥 모두 같은 파일이에요.
+`brew trust`는 이 저장소에서 받은 앱을 믿고 설치하겠다는 확인이에요. 최신 Homebrew는 이 단계가 있어야 설치해요.
 
-> 팀플릿은 애플 공증을 받지 않은 앱이라 처음 열 때 경고가 나올 수 있어요.
-> **시스템 설정 > 개인정보 보호 및 보안**에서 **그래도 열기**를 누르면 열려요. 한 번만 하면 돼요.
+또는 [**Teamplit-mac.dmg**](https://github.com/teamplit/homebrew-teamplit/releases/latest/download/Teamplit-mac.dmg)를 받아 응용 프로그램 폴더로 옮겨요. Apple 실리콘과 Intel 맥 모두 같은 파일이에요.
+
+> **처음 열 때 "열지 않음" 창이 떠요.** 팀플릿은 애플 공증을 받지 않은 무료 앱이라 macOS가 한 번 확인해요.
+> 1. **완료**를 눌러요. 휴지통으로 이동은 누르지 마세요.
+> 2. **시스템 설정 > 개인정보 보호 및 보안**을 열고 아래로 내려요.
+> 3. "차단되었습니다" 옆의 **그래도 열기**를 누르고 맥 암호를 넣어요.
+>
+> 설치 파일과 앱을 처음 열 때 한 번씩, 최대 두 번 해요. 업데이트할 때는 다시 뜨지 않아요.
 
 ### Windows
 
-[최신 릴리스](https://github.com/teamplit/homebrew-teamplit/releases/latest)에서 `Teamplit_버전_x64-setup.exe`를 받아 실행해요. Windows 10, 11 64비트에서 돼요.
+[**Teamplit-windows-setup.exe**](https://github.com/teamplit/homebrew-teamplit/releases/latest/download/Teamplit-windows-setup.exe)를 받아 실행해요. Windows 10, 11 64비트에서 돼요.
 
 > "Windows의 PC 보호" 창이 나오면 **추가 정보 > 실행**을 눌러요.
 
