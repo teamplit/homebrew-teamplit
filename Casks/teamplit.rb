@@ -1,7 +1,7 @@
 # 릴리스 워크플로가 버전과 dmg 의 sha256 을 채워 teamplit/homebrew-teamplit 의 Casks/teamplit.rb 로 올린다 (#83).
 cask "teamplit" do
-  version "0.1.1"
-  sha256 "8b10a5d7be48792e21b670b19e5f831281b7aa5df93dcea259f69e85e5a23556"
+  version "0.1.2"
+  sha256 "bb0658a32d5eed0f0f92c2097950c8ec65cd02e194a9f0d715af310b387f6ebe"
 
   url "https://github.com/teamplit/homebrew-teamplit/releases/download/v#{version}/Teamplit-mac.dmg"
   name "Teamplit"
